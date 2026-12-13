@@ -52,18 +52,24 @@
 
                             <div class="row g-4 mb-4">
                                 <div class="col-md-3">
-                                    <label for="kode_mk" class="form-label fw-bold fs-7">Kode MK <span class="text-danger">*</span></label>
-                                    <input type="text" class="form-control form-control-sm text-uppercase" id="kode_mk" name="kode_mk" placeholder="Contoh: RPL001" required>
+                                    <label for="kode_mk" class="form-label fw-bold fs-7">Kode MK <span
+                                            class="text-danger">*</span></label>
+                                    <input type="text" class="form-control form-control-sm text-uppercase" id="kode_mk"
+                                        name="kode_mk" placeholder="Contoh: RPL001" required>
                                 </div>
 
                                 <div class="col-md-5">
-                                    <label for="nama_mk" class="form-label fw-bold fs-7">Nama Mata Kuliah <span class="text-danger">*</span></label>
-                                    <input type="text" class="form-control form-control-sm" id="nama_mk" name="nama_mk" placeholder="Contoh: Pemrograman Web" required>
+                                    <label for="nama_mk" class="form-label fw-bold fs-7">Nama Mata Kuliah <span
+                                            class="text-danger">*</span></label>
+                                    <input type="text" class="form-control form-control-sm" id="nama_mk" name="nama_mk"
+                                        placeholder="Contoh: Pemrograman Web" required>
                                 </div>
 
                                 <div class="col-md-2">
-                                    <label for="sks" class="form-label fw-bold fs-7">Bobot SKS <span class="text-danger">*</span></label>
-                                    <select class="form-select form-select-sm" id="sks" name="sks" style="width: 100%;" required>
+                                    <label for="sks" class="form-label fw-bold fs-7">Bobot SKS <span
+                                            class="text-danger">*</span></label>
+                                    <select class="form-select form-select-sm" id="sks" name="sks"
+                                        style="width: 100%;" required>
                                         <option value="1">1 SKS</option>
                                         <option value="2" selected>2 SKS</option>
                                         <option value="3">3 SKS</option>
@@ -73,8 +79,10 @@
                                 </div>
 
                                 <div class="col-md-2">
-                                    <label for="semester" class="form-label fw-bold fs-7">Semester <span class="text-danger">*</span></label>
-                                    <select class="form-select form-select-sm" id="semester" name="semester" style="width: 100%;" required>
+                                    <label for="semester" class="form-label fw-bold fs-7">Semester <span
+                                            class="text-danger">*</span></label>
+                                    <select class="form-select form-select-sm" id="semester" name="semester"
+                                        style="width: 100%;" required>
                                         @for ($i = 1; $i <= 8; $i++)
                                             <option value="{{ $i }}">Semester {{ $i }}</option>
                                         @endfor
@@ -85,7 +93,8 @@
                             <div class="row g-4 mb-4">
                                 <div class="col-md-6">
                                     <label for="id_dosen" class="form-label fw-bold fs-7">Dosen Pengampu</label>
-                                    <select class="form-select form-select-sm" id="id_dosen" name="id_dosen" style="width: 100%;">
+                                    <select class="form-select form-select-sm" id="id_dosen" name="id_dosen"
+                                        style="width: 100%;">
                                         <option value="">-- Pilih Dosen Pengampu (Opsional) --</option>
                                     </select>
                                 </div>
@@ -93,8 +102,10 @@
                                 <div class="col-md-4" id="edit-only-fields-matkul" style="display:none;">
                                     <label class="form-label fw-bold fs-7 d-block">Status Mata Kuliah</label>
                                     <div class="form-check form-switch form-check-custom form-check-solid mt-2">
-                                        <input class="form-check-input h-20px w-35px" type="checkbox" id="is_active_mk" checked>
-                                        <label class="form-check-label fw-semibold text-gray-700 fs-7" for="is_active_mk">Aktif Ditawarkan</label>
+                                        <input class="form-check-input h-20px w-35px" type="checkbox" id="is_active_mk"
+                                            checked>
+                                        <label class="form-check-label fw-semibold text-gray-700 fs-7"
+                                            for="is_active_mk">Aktif Ditawarkan</label>
                                     </div>
                                 </div>
                             </div>
@@ -104,7 +115,8 @@
                                     <i class="fas fa-times me-1"></i> Batal
                                 </button>
                                 <button type="submit" class="btn btn-sm btn-success" id="btn-save-matkul">
-                                    <span class="spinner-border spinner-border-sm me-2" id="loading-save-matkul" style="display:none;"></span>
+                                    <span class="spinner-border spinner-border-sm me-2" id="loading-save-matkul"
+                                        style="display:none;"></span>
                                     <i class="fas fa-save me-1"></i> Simpan Data
                                 </button>
                             </div>
@@ -119,7 +131,8 @@
                     <div class="col-md-6">
                         <label for="cari-matkul" class="form-label fw-bold text-gray-700 fs-7">Pencarian</label>
                         <div class="input-group input-group-sm">
-                            <input type="text" id="cari-matkul" class="form-control" placeholder="Cari kode MK, nama mata kuliah, atau nama dosen...">
+                            <input type="text" id="cari-matkul" class="form-control"
+                                placeholder="Cari kode MK, nama mata kuliah, atau nama dosen...">
                             <button class="btn btn-primary px-4" type="button" id="btn-cari-matkul">
                                 <i class="fas fa-search"></i>
                             </button>
@@ -138,19 +151,21 @@
                 </div>
             </div>
 
-            {{-- TABEL DATATABLES ALA SIPADU --}}
+            {{-- TABEL DATATABLES --}}
             <div class="table-responsive">
-                <table class="table table-bordered table-striped table-hover align-middle gy-3 gs-3 fs-7" id="table-matkul">
+                <table class="table table-bordered table-striped table-hover align-middle gy-3 gs-3 fs-7"
+                    id="table-matkul">
                     <thead>
                         <tr class="fw-bold text-gray-800 bg-light border-bottom border-gray-300">
-                            <th class="text-center" style="width: 5%;">#</th>
+                            <th class="text-center" style="width: 5%;">No</th>
                             <th class="text-center" style="width: 12%;">Kode MK</th>
                             <th>Nama Mata Kuliah</th>
                             <th>Dosen Pengampu</th>
                             <th class="text-center" style="width: 10%;">SKS</th>
                             <th class="text-center" style="width: 12%;">Semester</th>
                             <th class="text-center" style="width: 9%;">Status</th>
-                            <th class="text-center" style="width: 10%;"><i class="fas fa-th-large text-gray-700"></i></th>
+                            <th class="text-center" style="width: 10%;"><i class="fas fa-th-large text-gray-700"></i>
+                            </th>
                         </tr>
                     </thead>
                     <tbody class="text-gray-700"></tbody>

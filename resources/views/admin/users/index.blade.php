@@ -154,13 +154,13 @@
                 </div>
             </div>
 
-            {{-- TABEL DATATABLES ALA SIPADU --}}
+            {{-- TABEL DATATABLES --}}
             <div class="table-responsive">
                 <table class="table table-bordered table-striped table-hover align-middle gy-3 gs-3 fs-7"
                     id="table-users">
                     <thead>
                         <tr class="fw-bold text-gray-800 bg-light border-bottom border-gray-300">
-                            <th class="text-center" style="width: 5%;">#</th>
+                            <th class="text-center" style="width: 5%;">No</th>
                             <th class="text-center" style="width: 15%;">NIM / NIDN</th>
                             <th>Nama Lengkap & Email</th>
                             <th class="text-center" style="width: 12%;">Role</th>

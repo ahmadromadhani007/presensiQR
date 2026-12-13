@@ -4,6 +4,7 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\Api\UserApiController;
 use App\Http\Controllers\Api\MataKuliahApiController;
+use App\Http\Controllers\Api\KrsApiController;
 
 /*
 |--------------------------------------------------------------------------
@@ -34,4 +35,11 @@ Route::prefix('mata-kuliah')->group(function () {
     Route::post('/', [MataKuliahApiController::class, 'store']);
     Route::put('/{id_mk}', [MataKuliahApiController::class, 'update']);
     Route::delete('/{id_mk}', [MataKuliahApiController::class, 'destroy']);
+});
+
+Route::prefix('krs')->group(function () {
+    Route::get('/', [KrsApiController::class, 'index']);
+    Route::post('/', [KrsApiController::class, 'store']);
+    Route::put('/{id_krs_mahasiswa}', [KrsApiController::class, 'update']);
+    Route::delete('/{id_krs_mahasiswa}', [KrsApiController::class, 'destroy']);
 });

@@ -28,4 +28,9 @@ Route::middleware('auth')->group(function () {
     Route::get('/admin/mata-kuliah', function () {
         return view('admin.mata_kuliah.index');
     })->name('admin.mata-kuliah.index');
+
+    // Route Manajemen KRS
+    Route::get('/admin/krs', function () {
+        return view('admin.krs.index');
+    })->name('admin.krs.index');
 });

@@ -49,7 +49,7 @@
 
                 <!-- Menu Dropdown / Accordion: Manajemen Data -->
                 <div data-kt-menu-trigger="click"
-                    class="menu-item menu-accordion {{ request()->routeIs('admin.users.*', 'admin.mata-kuliah.*') ? 'here show' : '' }}">
+                    class="menu-item menu-accordion {{ request()->routeIs('admin.users.*', 'admin.mata-kuliah.*', 'admin.krs.*') ? 'here show' : '' }}">
                     <span class="menu-link">
                         <span class="menu-icon">
                             <span class="svg-icon svg-icon-2">
@@ -80,6 +80,13 @@
                                 href="{{ route('admin.mata-kuliah.index') }}">
                                 <span class="menu-bullet"><span class="bullet bullet-dot"></span></span>
                                 <span class="menu-title">Data Mata Kuliah</span>
+                            </a>
+                        </div>
+                        <div class="menu-item">
+                            <a class="menu-link {{ request()->routeIs('admin.krs.*') ? 'active' : '' }}"
+                                href="{{ route('admin.krs.index') }}">
+                                <span class="menu-bullet"><span class="bullet bullet-dot"></span></span>
+                                <span class="menu-title">KRS Mahasiswa</span>
                             </a>
                         </div>
                     </div>
