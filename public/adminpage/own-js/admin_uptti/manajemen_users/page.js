@@ -166,7 +166,7 @@ jQuery.page = {
             ],
             paging: true,
             processing: true,
-            pageLength: 10,
+            pageLength: 5,
             ordering: false,
             lengthChange: false,
             autoWidth: false,
