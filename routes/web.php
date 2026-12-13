@@ -18,4 +18,9 @@ Route::middleware('auth')->group(function () {
     Route::get('/dashboard', function () {
         return view('dashboard');
     })->name('dashboard');
+
+    // Route Manajemen Pengguna
+    Route::get('/admin/users', function () {
+        return view('admin.users.index');
+    })->name('admin.users.index');
 });
