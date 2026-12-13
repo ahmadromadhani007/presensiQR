@@ -3,6 +3,7 @@
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\Api\UserApiController;
+use App\Http\Controllers\Api\MataKuliahApiController;
 
 /*
 |--------------------------------------------------------------------------
@@ -25,4 +26,12 @@ Route::prefix('users')->group(function () {
     Route::post('/', [UserApiController::class, 'store']);
     Route::put('/{id_users}', [UserApiController::class, 'update']);
     Route::delete('/{id_users}', [UserApiController::class, 'destroy']);
+});
+
+Route::prefix('mata-kuliah')->group(function () {
+    Route::get('/', [MataKuliahApiController::class, 'index']);
+    Route::get('/{id_mk}', [MataKuliahApiController::class, 'show']);
+    Route::post('/', [MataKuliahApiController::class, 'store']);
+    Route::put('/{id_mk}', [MataKuliahApiController::class, 'update']);
+    Route::delete('/{id_mk}', [MataKuliahApiController::class, 'destroy']);
 });

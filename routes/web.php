@@ -23,4 +23,9 @@ Route::middleware('auth')->group(function () {
     Route::get('/admin/users', function () {
         return view('admin.users.index');
     })->name('admin.users.index');
+
+    // Route Manajemen Mata Kuliah
+    Route::get('/admin/mata-kuliah', function () {
+        return view('admin.mata_kuliah.index');
+    })->name('admin.mata-kuliah.index');
 });
